@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scientific Paper"
+  short_description: "Research, evaluate, and write evidence-based papers"
+  default_prompt: "Use $scientific-paper to assess this topic and develop a concise, evidence-based scientific manuscript in LaTeX and PDF."
